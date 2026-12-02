@@ -2,7 +2,7 @@
 
 **Energy engineer working on heat pumps and industrial heat decarbonisation, building energy systems, CFD, wind energy and machine learning for energy.**
 
-M.Sc. candidate in Energy Engineering at the **University of Padova** (average 28/30), with a B.Tech. in Mechanical Engineering from **VIT** (9.33/10, top 5 of the school). My background spans mechanical design, thermal and fluid engineering, robotics and machine learning, and I have studied and worked in Ethiopia, India and Italy.
+M.Sc. candidate in Energy Engineering at the **University of Padova**, with a B.Tech. in Mechanical Engineering from **VIT** (9.33/10, top 5 of the school). My background spans mechanical design, thermal and fluid engineering, robotics and machine learning, and I have studied and worked in Ethiopia, India and Italy.
 
 🌐 [kalebkassa.com](https://www.kalebkassa.com) · 💼 [LinkedIn](https://www.linkedin.com/in/kaleb-kassa)
 
