@@ -1,6 +1,6 @@
 # Hi, I'm Kaleb 👋
 
-**Energy engineer working on heat pumps and industrial heat decarbonisation, building energy systems, CFD, wind energy and machine learning for energy.**
+**Energy engineer working on heat pumps and industrial heat decarbonisation, digital twins, building energy systems, CFD, wind energy and machine learning for energy.**
 
 M.Sc. candidate in Energy Engineering at the **University of Padova**, with a B.Tech. in Mechanical Engineering from **VIT** (9.33/10, top 5 of the school). My background spans mechanical design, thermal and fluid engineering, robotics and machine learning, and I have studied and worked in Ethiopia, India and Italy.
 
